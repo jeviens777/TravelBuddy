@@ -21,6 +21,8 @@ Multi-screen React Native app dengan React Navigation.
 3. Scan QR code di Expo Go
 
 ## Screenshots
-
+![Home](./assets/IMG_8775.PNG)
+![Detail](./assets/IMG_8776.PNG)
+![Favorites](./assets/IMG_8777.PNG)
 ## Author
 Jeviens Paradisa Finie Adena
