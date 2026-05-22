@@ -24,4 +24,4 @@ Multi-screen React Native app dengan React Navigation.
 
 
 ## Author
-[Nama Kamu]
+Jeviens Paradisa Finie Adena
