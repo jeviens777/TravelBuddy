@@ -22,7 +22,7 @@ Multi-screen React Native app dengan React Navigation.
 
 ## Screenshots
 ![Home](./IMG_8775.PNG)
-![Detail](./assets/IMG_8776.PNG)
-![Favorites](./assets/IMG_8777.PNG)
+![Detail](./IMG_8776.PNG)
+![Favorites](./IMG_8777.PNG)
 ## Author
 Jeviens Paradisa Finie Adena
